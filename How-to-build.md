@@ -95,3 +95,4 @@ make
 1. Run tests: `~/llst/build $ cmake .. -DBUILD_TESTS=On && make check`
 2. Build with mingw: `~/llst/build $ cmake .. -DCMAKE_TOOLCHAIN_FILE=../cmake/toolchain/mingw32.cmake -DUSE_READLINE=Off && make`
 3. Build JIT: `~/llst/build $ cmake .. -DUSE_LLVM=On && make`
+3. Build with clang: `~/llst/build $ cmake .. -DCMAKE_CXX_COMPILER=clang++ && make`
