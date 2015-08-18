@@ -1,6 +1,6 @@
 # HOWTO generate log
 
-Run `llst`, a file named `gc.log` will be created in the current directory. We choose Java format of logs to reduce the number of overengineering.
+Run `llst`, a file named `gc.log` will be created in the current directory. We chose Java format of logs to reduce the number of overengineering.
 
 # Where can I get gcviewer?
 
@@ -8,9 +8,9 @@ http://sourceforge.net/projects/gcviewer/
 
 # GCViewer posibilities
 
-Util can be runned in GUI (default mode) if you type `java -jar gcviewer.jar` and then choose your log file. Or `java -jar gcviewer.jar gc.log` for explicit file selection in command line. GUI useful for runtime tracking metrics (chart+summary), scale chart.
+GCViewer can be launched in GUI (default mode): type `java -jar gcviewer.jar` and then choose your log file. Or type `java -jar gcviewer.jar gc.log` to explicitly select file in command line. GUI is useful for runtime tracking metrics (chart+summary) and scale charts.
 
-Also you can type `java -jar gcviewer.jar gc.log summary.csv chart.png` to obtain the same characteristics statically in files for summary info (comma separated value format) and chart (png). That mode useful for usage in scripts for automatic testing gc and parsing results.
+Also you can type `java -jar gcviewer.jar gc.log summary.csv chart.png` to obtain the same characteristics statically in files for summary info (comma separated value format) and chart (png). That mode is useful in scripts for automatic testing gc and parsing results.
 
 ## GCViewer summary information
 
