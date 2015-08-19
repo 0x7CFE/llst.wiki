@@ -14,7 +14,9 @@ Also you can type `java -jar gcviewer.jar gc.log summary.csv chart.png` to obtai
 
 ## GCViewer summary information
 
-GCViewer oriented on java which supplying multiple gc at the same type and in most cases uses generational gc with different algorithms in generations, so many metrics is not available in output. Example of csv: 
+GCViewer ориентирован на java инфраструктуру. В мире java (как впрочем и везде) преобладает сборка по поколениям, поэтому множество метрик GCViewer ориентированны на детальный анализ работы разных поколений. Более того показатели ориентированы на "классическую" (для java) модель сборщика по поколениям: 3 поколения, младшее - edem (с полями from и to), далее survived, и старшее - old. Так как сейчас в проекте реализованы базовые алгоритмы сборки, в графах и в summary большая часть информации будет скрыта.
+
+Example of csv: 
 
 ```
 gcLogFile; gc.log; -
