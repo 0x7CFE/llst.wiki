@@ -14,7 +14,7 @@ Also you can type `java -jar gcviewer.jar gc.log summary.csv chart.png` to obtai
 
 ## GCViewer summary information
 
-GCViewer ориентирован на java инфраструктуру. В мире java (как впрочем и везде) преобладает сборка по поколениям, поэтому множество метрик GCViewer ориентированны на детальный анализ работы разных поколений. Более того показатели ориентированы на "классическую" (для java) модель сборщика по поколениям: 3 поколения, младшее - edem (с полями from и to), далее survived, и старшее - old. Так как сейчас в проекте реализованы базовые алгоритмы сборки, в графах и в summary большая часть информации будет скрыта.
+GCViwer is aimed to work with Java log format, but it can also handle our gc.log! GCViewer has many features to work with generational garbage collectors with 3 generations: young, survived and old. We have implemented basic algorithms so far, that's many metrics are omitted.
 
 Example of csv: 
 
@@ -35,7 +35,7 @@ avgRelativePostGCInc; n.a.; M/coll
 freedMemoryByGC; 235.171; M
 ```
 
-Example of interesting metrics: avgPause, avgPauseσ, throughput, totalTime.
+The list of interesting metrics: avgPause, avgPauseσ, throughput, totalTime.
 
 ## GCViewer chart
 
